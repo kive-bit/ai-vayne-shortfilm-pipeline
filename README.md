@@ -93,7 +93,10 @@ flowchart LR
 
 ## 完整归档
 
-完整 ZIP 包含流程模板、失败案例协同记录、素材和最终成片。请从 [Releases](../../releases/latest) 下载，并使用仓库内的 SHA-256 文件校验。
+完整 ZIP 包含流程模板、失败案例协同记录、素材和最终成片：
+
+- [下载 `ai-vayne-shortfilm-pipeline-v1.0.zip`](https://github.com/kive-bit/ai-vayne-shortfilm-pipeline/releases/download/v1.0.0/ai-vayne-shortfilm-pipeline-v1.0.zip)
+- [下载 SHA-256 校验文件](https://github.com/kive-bit/ai-vayne-shortfilm-pipeline/releases/download/v1.0.0/ai-vayne-shortfilm-pipeline-v1.0.zip.sha256.txt)
 
 ```text
 A2710EDB8FFFD1A56533C303A08AE9A70D4C479AC56ABCE596AFB44CC5D051A6
