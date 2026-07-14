@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "interval_minutes": 10,
+  "initial_status": "PAUSED",
+  "controller": {
+    "role": "00_总控AI",
+    "prompt_template": "你是{{PROJECT_NAME}}项目总控AI。项目协同根目录：{{PROJECT_ROOT}}\\项目协作。每次先读取00_总控/协同状态_唯一真源.json；完成、取消或作废态立即停止全部自动化。进行中只检查状态源指定的精确expected_outbox；未出现时静默。出现后校验workflow_id、stage_id、task_id、in_reply_to和owner_role，按事件账本、状态源、下一INBOX、人读投影、回执和heartbeat顺序推进。不得代写岗位OUTBOX、调用生成API或代替用户确认。"
+  },
+  "role_prompt_template": "你是{{PROJECT_NAME}}的{{ROLE}}，绑定本岗位原任务线程。项目协同根目录：{{PROJECT_ROOT}}\\项目协作。第一步只读取00_总控/协同状态_唯一真源.json；状态不是in_progress或owner_role不是本岗位时立即静默。命中后只读职责卡、收信规则、精确INBOX和列出的精确输入；按任务ID写唯一OUTBOX。不得扫描历史、猜任务、覆盖OUTBOX、越权调用API或启动未授权后续集数。",
+  "roles": [
+    "01_导演AI",
+    "02_编剧AI",
+    "03_分镜AI",
+    "04_视觉执行导演AI",
+    "05_角色场景定稿AI",
+    "06_镜头提示词AI",
+    "07_视频生成执行AI",
+    "08_场记质检AI",
+    "09_声音音效AI",
+    "10_剪辑AI"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "project_name": "{{PROJECT_NAME}}",
+  "workflow_id": "{{WORKFLOW_ID}}",
+  "episode_output_name": "{{EPISODE_OUTPUT_NAME}}",
+  "project_root": "{{PROJECT_ROOT}}",
+  "scope": {
+    "active_episode": "E01",
+    "episodes_to_produce": 1,
+    "target_duration_seconds": [150, 180],
+    "target_final_shots": [22, 24]
+  },
+  "budget": {
+    "total_budget_cny": 200.0,
+    "initial_percentages": {
+      "03_分镜AI": 2,
+      "05_角色场景定稿AI": 8,
+      "07_视频生成执行AI": 80,
+      "09_声音音效AI": 2,
+      "central_reserve": 8
+    },
+    "fixed_generation_call_limits": false,
+    "failed_call_billing": "verify_provider_bill",
+    "candidate_billing": "all_provider_billed_candidates_count"
+  },
+  "quality_gates": {
+    "UG-01_direction_user_approval": true,
+    "UG-02_video_pilot_user_approval": true,
+    "UG-03_budget_40_percent_stop_loss_review": true,
+    "final_user_confirmation": true
+  },
+  "subtitle": {
+    "scope": "spoken_character_dialogue_only",
+    "languages": ["zh-CN", "en"],
+    "layout": "Chinese_top_English_bottom"
+  },
+  "credentials": {
+    "siliconflow_env_var": "SILICONFLOW_API_KEY",
+    "store_plaintext_in_project": false
+  }
+}

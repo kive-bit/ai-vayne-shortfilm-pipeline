@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "project_name": "{{PROJECT_NAME}}",
+  "controller": {
+    "role": "00_总控AI",
+    "automation_id": "{{CONTROLLER_AUTOMATION_ID}}",
+    "target_thread_id": "{{CONTROLLER_THREAD_ID}}"
+  },
+  "roles": [
+    {"role":"01_导演AI","automation_id":"{{A01}}","target_thread_id":"{{T01}}"},
+    {"role":"02_编剧AI","automation_id":"{{A02}}","target_thread_id":"{{T02}}"},
+    {"role":"03_分镜AI","automation_id":"{{A03}}","target_thread_id":"{{T03}}"},
+    {"role":"04_视觉执行导演AI","automation_id":"{{A04}}","target_thread_id":"{{T04}}"},
+    {"role":"05_角色场景定稿AI","automation_id":"{{A05}}","target_thread_id":"{{T05}}"},
+    {"role":"06_镜头提示词AI","automation_id":"{{A06}}","target_thread_id":"{{T06}}"},
+    {"role":"07_视频生成执行AI","automation_id":"{{A07}}","target_thread_id":"{{T07}}"},
+    {"role":"08_场记质检AI","automation_id":"{{A08}}","target_thread_id":"{{T08}}"},
+    {"role":"09_声音音效AI","automation_id":"{{A09}}","target_thread_id":"{{T09}}"},
+    {"role":"10_剪辑AI","automation_id":"{{A10}}","target_thread_id":"{{T10}}"}
+  ]
+}

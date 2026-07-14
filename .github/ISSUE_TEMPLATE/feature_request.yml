@@ -1,0 +1,25 @@
+name: Feature request
+description: 提议可审计、可止损的流程改进
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: 需求与场景
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议方案
+      description: 说明岗位、状态、预算、API 权限和人工确认点的影响。
+    validations:
+      required: true
+  - type: textarea
+    id: stoploss
+    attributes:
+      label: 止损与验收
+      description: 如何判断继续、返工或停止？
+    validations:
+      required: true

@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-07-14T01:48:00-04:00",
+  "default_provider_id": "siliconflow-cn",
+  "providers": {
+    "siliconflow-cn": {
+      "provider": "SiliconFlow",
+      "region": "cn",
+      "base_url": "https://api.siliconflow.cn/v1",
+      "allowed_hosts": [
+        "api.siliconflow.cn"
+      ],
+      "forbidden_hosts": [
+        "api.siliconflow.com",
+        "api.ap.siliconflow.com"
+      ],
+      "credential_env": "SILICONFLOW_API_KEY",
+      "credential_scope": "User",
+      "endpoints": {
+        "models": "/models",
+        "images_generations": "/images/generations"
+      },
+      "verified_models": {
+        "reference_image_edit": "Qwen/Qwen-Image-Edit-2509"
+      },
+      "free_preflight_required": true
+    }
+  }
+}

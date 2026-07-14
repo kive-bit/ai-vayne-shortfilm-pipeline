@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0",
+  "project_name": "{{PROJECT_NAME}}",
+  "source_document": null,
+  "must_read_before_visual_work": true,
+  "assets": [
+    {
+      "asset_id": "CHARACTER_MAIN_01",
+      "character": "待填写",
+      "path": "{{PROJECT_ROOT}}\\素材\\01_人设参考图\\待填写.png",
+      "sha256": null,
+      "usage": "identity_and_wardrobe_reference",
+      "rights_note": "由项目所有者确认"
+    }
+  ]
+}

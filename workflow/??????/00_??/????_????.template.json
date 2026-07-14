@@ -1,0 +1,82 @@
+{
+  "schema_version": "1.0",
+  "project_id": "{{PROJECT_ID}}",
+  "project_name": "{{PROJECT_NAME}}",
+  "revision": 1,
+  "updated_at": null,
+  "workflow": {
+    "workflow_id": "{{WORKFLOW_ID}}",
+    "status": "awaiting_user_start",
+    "episode_scope": {
+      "active_episode": "E01_{{EPISODE_OUTPUT_NAME}}",
+      "episodes_to_produce": 1,
+      "episodes_2_plus": "blocked_not_started"
+    },
+    "start_gate": {
+      "status": "pending",
+      "required_text": "开启项目"
+    },
+    "quality_gates": {
+      "UG-01": {"status": "pending", "position": "after_E01-S05"},
+      "UG-02": {"status": "pending", "position": "after_E01-S11"},
+      "UG-03": {"status": "pending", "position": "before_total_spend_exceeds_40_percent"},
+      "FINAL": {"status": "pending", "position": "E01-S17"}
+    },
+    "current_stage_id": "SETUP",
+    "current_task_id": "{{WORKFLOW_ID}}-SETUP",
+    "owner_role": "USER",
+    "inbox": null,
+    "expected_outbox": null,
+    "completed_stages": [],
+    "correction_counts": {},
+    "stage_route": [
+      {"stage_id":"E01-S01","task_id":"{{WORKFLOW_ID}}-S01-DIRECTOR-PRODUCTION-LOCK","owner_role":"01_导演AI"},
+      {"stage_id":"E01-S02","task_id":"{{WORKFLOW_ID}}-S02-WRITER-PRODUCTION-SCRIPT","owner_role":"02_编剧AI"},
+      {"stage_id":"E01-S03","task_id":"{{WORKFLOW_ID}}-S03-DIRECTOR-SCRIPT-REVIEW","owner_role":"01_导演AI"},
+      {"stage_id":"E01-S04","task_id":"{{WORKFLOW_ID}}-S04-STORYBOARD-PRODUCTION","owner_role":"03_分镜AI"},
+      {"stage_id":"E01-S05","task_id":"{{WORKFLOW_ID}}-S05-DIRECTOR-STORYBOARD-REVIEW","owner_role":"01_导演AI"},
+      {"stage_id":"E01-S06","task_id":"{{WORKFLOW_ID}}-S06-VISUAL-EXECUTION-PLAN","owner_role":"04_视觉执行导演AI"},
+      {"stage_id":"E01-S07","task_id":"{{WORKFLOW_ID}}-S07-ASSET-FINALS","owner_role":"05_角色场景定稿AI"},
+      {"stage_id":"E01-S08","task_id":"{{WORKFLOW_ID}}-S08-DIRECTOR-ASSET-REVIEW","owner_role":"01_导演AI"},
+      {"stage_id":"E01-S09","task_id":"{{WORKFLOW_ID}}-S09-SHOT-PROMPTS","owner_role":"06_镜头提示词AI"},
+      {"stage_id":"E01-S10","task_id":"{{WORKFLOW_ID}}-S10-VIDEO-PILOT","owner_role":"07_视频生成执行AI"},
+      {"stage_id":"E01-S11","task_id":"{{WORKFLOW_ID}}-S11-QC-PILOT","owner_role":"08_场记质检AI"},
+      {"stage_id":"E01-S12","task_id":"{{WORKFLOW_ID}}-S12-VIDEO-BATCH","owner_role":"07_视频生成执行AI"},
+      {"stage_id":"E01-S13","task_id":"{{WORKFLOW_ID}}-S13-QC-FULL","owner_role":"08_场记质检AI"},
+      {"stage_id":"E01-S14","task_id":"{{WORKFLOW_ID}}-S14-SOUND-PACKAGE","owner_role":"09_声音音效AI"},
+      {"stage_id":"E01-S15","task_id":"{{WORKFLOW_ID}}-S15-EDIT-MASTER","owner_role":"10_剪辑AI"},
+      {"stage_id":"E01-S16","task_id":"{{WORKFLOW_ID}}-S16-DIRECTOR-FINAL-REVIEW","owner_role":"01_导演AI"},
+      {"stage_id":"E01-S17","task_id":"{{WORKFLOW_ID}}-S17-USER-FINAL-CONFIRMATION","owner_role":"USER"}
+    ]
+  },
+  "paths": {
+    "project_root": "{{PROJECT_ROOT}}",
+    "coordination_root": "{{PROJECT_ROOT}}\\项目协作",
+    "asset_root": "{{PROJECT_ROOT}}\\素材",
+    "final_root": "{{PROJECT_ROOT}}\\成片\\{{EPISODE_OUTPUT_NAME}}",
+    "api_ledger": "00_总控/API调用账本_{{WORKFLOW_ID}}.jsonl",
+    "event_ledger": "00_总控/协同事件账本_{{WORKFLOW_ID}}.jsonl"
+  },
+  "api_policy": {
+    "mode": "disabled",
+    "paid_call_authorized": false,
+    "controller_api_prohibited": true,
+    "total_budget_cny": 200.0,
+    "spent_cny": 0.0,
+    "remaining_cny": 200.0,
+    "central_reserve_cny": 16.0,
+    "fixed_generation_call_limits": false,
+    "role_limits": {
+      "03_分镜AI": {"budget_cny":4.0,"max_calls":null,"allowed":"storyboard_reference_images","calls_used":0,"spent_cny":0.0},
+      "05_角色场景定稿AI": {"budget_cny":16.0,"max_calls":null,"allowed":"character_scene_prop_final_images","calls_used":0,"spent_cny":0.0},
+      "07_视频生成执行AI": {"budget_cny":160.0,"max_calls":null,"allowed":"video_pilot_batch_and_qc_must_fix","calls_used":0,"spent_cny":0.0},
+      "09_声音音效AI": {"budget_cny":4.0,"max_calls":null,"allowed":"sound_generation_when_local_insufficient","calls_used":0,"spent_cny":0.0}
+    }
+  },
+  "automation_policy": {
+    "heartbeat_interval_minutes": 10,
+    "active_role_heartbeat": null,
+    "only_current_owner_active": true,
+    "controller_heartbeat": null
+  }
+}
