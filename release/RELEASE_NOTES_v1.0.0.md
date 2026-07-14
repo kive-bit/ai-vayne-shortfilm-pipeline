@@ -6,8 +6,8 @@
 
 ## Release 附件
 
-- `交付包_流程复用_v1.0.zip`：完整流程、协同记录、素材、成片和说明书。
-- `交付包_流程复用_v1.0.zip.sha256.txt`：ZIP 的 SHA-256 校验值。
+- `ai-vayne-shortfilm-pipeline-v1.0.zip`：完整流程、协同记录、素材、成片和说明书。
+- `ai-vayne-shortfilm-pipeline-v1.0.zip.sha256.txt`：ZIP 的 SHA-256 校验值。
 
 ## SHA-256
 
