@@ -7,7 +7,7 @@
 ## Release 附件
 
 - `ai-vayne-shortfilm-pipeline-v1.0.zip`：完整流程、协同记录、素材、成片和说明书。
-- `ai-vayne-shortfilm-pipeline-v1.0.zip.sha256.txt`：ZIP 的 SHA-256 校验值。
+- `SHA256SUMS.txt`：与 Release ZIP 文件名完全匹配的 SHA-256 校验文件。
 
 ## SHA-256
 
